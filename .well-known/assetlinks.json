@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.lisamona9572_code.twa",
+        "sha256_cert_fingerprints": ["BA:24:C7:B7:DF:54:DC:57:F6:F1:A0:05:8E:D2:77:DE:C6:4F:D6:CA:D9:82:BC:CC:69:4E:FD:53:20:24:5C:39"]
+      }
+    }]
